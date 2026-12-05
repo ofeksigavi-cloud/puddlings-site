@@ -149,6 +149,7 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; text-decor
   border: 2px dashed var(--line); border-radius: var(--radius);
   line-height: 1.25;
 }
+a.badge { border-style: solid; box-shadow: 4px 4px 0 var(--shadow); text-decoration: none; }
 .badge small { color: var(--muted); font-size: 0.8rem; }
 .badge strong { font-family: var(--font-pixel); font-weight: 400; font-size: 1.25rem; }
 
