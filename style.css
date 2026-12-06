@@ -149,7 +149,6 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; text-decor
   border: 2px dashed var(--line); border-radius: var(--radius);
   line-height: 1.25;
 }
-a.badge { border-style: solid; box-shadow: 4px 4px 0 var(--shadow); text-decoration: none; }
 .badge small { color: var(--muted); font-size: 0.8rem; }
 .badge strong { font-family: var(--font-pixel); font-weight: 400; font-size: 1.25rem; }
 
@@ -162,6 +161,11 @@ a.badge { border-style: solid; box-shadow: 4px 4px 0 var(--shadow); text-decorat
   font-weight: 700; text-decoration: none;
 }
 .btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--shadow); }
+
+/* Official App Store badge: Apple asks for clear space around it and at least 40px height. */
+.store-badge { display: inline-flex; padding: 2px; border-radius: 10px; }
+.store-badge img { display: block; height: 54px; width: auto; }
+.store-badge:hover img { transform: translate(-1px, -1px); }
 
 .cta-row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-top: 1.5rem; }
 
